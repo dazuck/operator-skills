@@ -1,3 +1,5 @@
+> **Archived.** These skills are out of date. Current versions live in [github.com/dazuck/skills](https://github.com/dazuck/skills), one folder per skill.
+
 # Operator Skills
 
 Reusable Claude skills for startup operators and founders.
